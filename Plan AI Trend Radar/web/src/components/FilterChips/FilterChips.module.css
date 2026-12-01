@@ -1,0 +1,49 @@
+.scroller {
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-inline: -0.4rem;
+  padding: 0.4rem;
+}
+
+.scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.filters {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filters button {
+  position: relative;
+  padding: 0.62rem 0.85rem;
+  color: var(--color-muted);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.77rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  color: var(--color-ink);
+  background: var(--color-surface-raised);
+}
+
+.filters .selected {
+  color: var(--color-accent-ink);
+  background: var(--color-accent-soft);
+}
+
+.divider {
+  position: absolute;
+  top: 20%;
+  right: -0.3rem;
+  width: 1px;
+  height: 60%;
+  background: var(--color-line);
+}

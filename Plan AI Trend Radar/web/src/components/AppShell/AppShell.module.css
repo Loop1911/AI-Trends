@@ -1,0 +1,114 @@
+.site {
+  min-height: 100vh;
+}
+
+.skipLink {
+  position: fixed;
+  z-index: 100;
+  top: var(--space-3);
+  left: var(--space-3);
+  padding: 0.7rem 1rem;
+  color: var(--color-accent-ink);
+  background: var(--color-accent-soft);
+  border-radius: var(--radius-pill);
+  transform: translateY(-160%);
+}
+
+.skipLink:focus {
+  transform: translateY(0);
+}
+
+.header {
+  width: min(100% - 2rem, var(--page-width));
+  margin-inline: auto;
+  padding-block: 2rem 1.25rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 720;
+  letter-spacing: -0.025em;
+}
+
+.mark {
+  width: 0.7rem;
+  height: 0.7rem;
+  background: var(--color-accent);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-20deg);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.nav a {
+  color: var(--color-muted);
+}
+
+.nav a:hover,
+.nav .active {
+  color: var(--color-ink);
+}
+
+.active {
+  text-decoration-color: var(--color-accent);
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.45rem;
+}
+
+.tagline {
+  margin-top: 0.6rem;
+  color: var(--color-muted);
+  font-family: var(--font-serif);
+  font-size: 0.86rem;
+}
+
+.main {
+  min-height: 65vh;
+}
+
+.footer {
+  width: min(100% - 2rem, var(--page-width));
+  margin: var(--space-8) auto 0;
+  padding-block: var(--space-5);
+  color: var(--color-muted);
+  border-top: 1px solid var(--color-line);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 540px) {
+  .header {
+    padding-top: 1.25rem;
+  }
+
+  .headerInner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

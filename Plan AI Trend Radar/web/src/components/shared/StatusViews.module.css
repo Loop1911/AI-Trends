@@ -1,0 +1,60 @@
+.list {
+  display: grid;
+  gap: 1px;
+}
+
+.skeleton {
+  display: grid;
+  gap: 0.9rem;
+  padding-block: 2rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.skeleton span {
+  width: 35%;
+  height: 0.8rem;
+  background: var(--color-line);
+  border-radius: var(--radius-pill);
+  animation: soften 1.4s ease-in-out infinite alternate;
+}
+
+.skeleton span:nth-child(2) {
+  width: 72%;
+  height: 1.5rem;
+}
+
+.skeleton span:nth-child(3) {
+  width: 55%;
+}
+
+.error {
+  padding: var(--space-7);
+  text-align: center;
+  background: var(--color-surface-raised);
+  border-radius: var(--radius-large);
+}
+
+.error h2 {
+  font-size: 1.7rem;
+}
+
+.error p {
+  margin-top: var(--space-3);
+  color: var(--color-muted);
+}
+
+.error button {
+  margin-top: var(--space-5);
+  padding: 0.75rem 1rem;
+  color: var(--color-button-ink);
+  background: var(--color-accent);
+  border: 0;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+
+@keyframes soften {
+  to {
+    opacity: 0.45;
+  }
+}

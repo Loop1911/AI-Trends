@@ -1,0 +1,124 @@
+.wrap {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.progress {
+  display: flex;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-bottom: var(--space-4);
+}
+
+.progress span {
+  width: 0.45rem;
+  height: 0.45rem;
+  background: var(--color-line);
+  border-radius: 50%;
+}
+
+.progress .done {
+  background: var(--color-accent);
+}
+
+.stage {
+  min-height: 420px;
+}
+
+.card {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.6rem, 6vw, 4rem);
+  background: var(--color-surface-raised);
+  border-radius: calc(var(--radius-large) * 1.2);
+  box-shadow: var(--shadow-soft);
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.card:active {
+  cursor: grabbing;
+}
+
+.kicker {
+  margin-bottom: var(--space-4);
+  color: var(--color-accent-ink);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  max-width: 15ch;
+  font-size: clamp(2.1rem, 6vw, 3.5rem);
+}
+
+.summary {
+  max-width: 580px;
+  margin-top: var(--space-4);
+  color: var(--color-muted);
+  font-size: 1.15rem;
+}
+
+.reason {
+  margin-top: var(--space-5);
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--color-accent);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: var(--space-6);
+}
+
+.actions button,
+.finish button {
+  padding: 0.78rem 1.1rem;
+  color: var(--color-ink);
+  background: transparent;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.actions .primary {
+  color: var(--color-button-ink);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.finish {
+  align-items: center;
+  text-align: center;
+  cursor: default;
+}
+
+.finish p:not(.kicker) {
+  max-width: 420px;
+  margin-block: var(--space-4);
+  color: var(--color-muted);
+}
+
+.caption {
+  margin-top: var(--space-4);
+  color: var(--color-muted);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+@media (max-width: 500px) {
+  .stage,
+  .card {
+    min-height: 390px;
+  }
+}

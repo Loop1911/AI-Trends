@@ -1,0 +1,10 @@
+{
+  "description": "Explore emerging AI ideas in plain English, see which companies are adopting them, and find out what matters to product, business, engineering, and risk teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

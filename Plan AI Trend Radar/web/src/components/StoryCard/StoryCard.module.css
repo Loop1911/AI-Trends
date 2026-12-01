@@ -1,0 +1,59 @@
+.card {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.link {
+  display: block;
+  padding-block: clamp(1.8rem, 4vw, 2.7rem);
+  border-radius: var(--radius-small);
+}
+
+.link:hover h3 {
+  color: var(--color-accent-ink);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.stage,
+.understood {
+  padding: 0.3rem 0.55rem;
+  color: var(--color-muted);
+  background: var(--color-surface-raised);
+  border-radius: var(--radius-pill);
+}
+
+.newBadge {
+  color: var(--color-accent-ink);
+}
+
+.card h3 {
+  max-width: 20ch;
+  font-size: clamp(1.7rem, 4vw, 2.45rem);
+  transition: color 180ms ease;
+}
+
+.summary {
+  max-width: 650px;
+  margin-top: 0.8rem;
+  color: var(--color-muted);
+  font-size: 1.08rem;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1.2rem;
+  color: var(--color-muted);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+}
